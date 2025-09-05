@@ -1,0 +1,78 @@
+body {
+            background: linear-gradient(to bottom right, #ff80ab, #ff4081);
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 64, 129, 0.5);
+        }
+        .fotinha {
+            flex-shrink: 0;
+        }
+        .fotinha img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 50%;
+            border: 5px solid #e91e63;
+            box-shadow: 0 5px 15px rgba(255, 64, 129, 0.3);
+            object-fit: cover;
+        }
+        .texto {
+            text-align: center;
+        }
+        .nome {
+            font-size: 2.5rem;
+            color: #c2185b;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 5px rgba(194, 24, 91, 0.3);
+        }
+        .descrição {
+            font-size: 1.2rem;
+            color: #880e4f;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: #e91e63;
+            color: white;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.3s;
+            text-decoration: none;
+        }
+        .links a:hover {
+            background-color: #c2185b;
+            transform: translateY(-5px);
+        }
+    
+        @media (min-width: 768px) {
+            .presentation-container {
+                flex-direction: row;
+                align-items: flex-start;
+                gap: 40px;
+            }
+            .text-section {
+                text-align: left;
+                flex: 1;
+            }
+        }

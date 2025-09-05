@@ -1,0 +1,147 @@
+body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header com tema Euphoria: fundo escuro com toques neon */
+        header {
+            background: linear-gradient(to right, #8b008b, #ff1493); /* Roxo para rosa choque */
+            padding: 1.5rem;
+            box-shadow: 0 0 20px rgba(255, 20, 147, 0.8);
+            text-align: center;
+        }
+
+        /* Nome do blog */
+        .blog-title {
+            font-family: 'Arial Black', Arial, sans-serif;
+            font-size: 2.8rem;
+            color: #00bfff;
+            text-shadow: 0 0 15px rgba(0, 191, 255, 0.9);
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            margin: 0 1.5rem;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            transition: background 0.3s, text-shadow 0.3s;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            background-color: rgba(0, 191, 255, 0.5); /* Azul elétrico */
+            border-radius: 10px;
+            text-shadow: 0 0 10px #ffffff;
+        }
+
+        /* Main Layout usando Grid inspirado em contrastes dramáticos */
+        main {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 2rem;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .articles {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border: 2px solid #ff1493;
+            box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+        }
+
+        .sidebar {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border: 2px solid #00bfff;
+            box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+        }
+
+        /* Responsividade: sidebar abaixo em mobile */
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+
+        /* Footer com tema escuro neon */
+        footer {
+            background: linear-gradient(to right, #0d0d0d, #8b008b);
+            color: #ffffff;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.8);
+        }
+
+        .article {
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #ff1493;
+        }
+
+        .article h2 {
+            color: #00bfff; /* Azul elétrico */
+            text-shadow: 0 0 10px rgba(0, 191, 255, 0.8);
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .article p {
+            line-height: 1.6;
+            color: #e0e0e0;
+            font-style: italic; /* Remetendo ao drama pessoal */
+        }
+
+        .article img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 1rem;
+            filter: brightness(0.8) contrast(1.2); /* Filtro dramático */
+            box-shadow: 0 0 15px rgba(255, 20, 147, 0.5);
+        }
+
+        .sidebar h3 {
+            color: #ff1493;
+            text-shadow: 0 0 10px rgba(255, 20, 147, 0.8);
+            text-transform: uppercase;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar li {
+            margin: 0.5rem 0;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .sidebar p {
+            color: #c0c0c0;
+            font-size: 0.9rem;
+        }

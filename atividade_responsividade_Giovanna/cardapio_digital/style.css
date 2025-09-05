@@ -1,0 +1,86 @@
+body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5dc; /* Beige aconchegante */
+            color: #5c4033; /* Marrom escuro para texto */
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #deb887; /* Marrom claro para header */
+            border-bottom: 5px solid #8b4513; /* Marrom escuro para borda */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #ffffff;
+        }
+
+        .menu-section {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: 1fr; /* Padrão 1 coluna */
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr); /* Tablet: 2 colunas */
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(3, 1fr); /* Desktop: 3 colunas */
+            }
+        }
+
+        .card {
+            background-color: #faf0e6; /* Beige mais claro para cards */
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            font-size: 1.5rem;
+            color: #8b4513;
+        }
+
+        .card p {
+            margin: 0 0 10px;
+            font-size: 1rem;
+            color: #5c4033;
+        }
+
+        .card .price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #d2691e;
+        }

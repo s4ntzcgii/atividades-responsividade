@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>THE CHOICE</title>
+</head>
+<body>
+    <header>
+        <div class="logo">THE <span>CHOICE</span></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#info">Sobre</a></li>
+                <li><a href="#footer">Contato</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" role="button" tabindex="0">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Prepare-se para THE CHOICE</h1>
+                <p>O maior show do ano! Venha celebrar a música e a energia inesquecível com performances incríveis em São Paulo.</p>
+            </div>
+            <img src="html.png" alt="Cenario de palco iluminado com fogos de artificio, multidão animada no show de THE CHOICE em São Paulo, palco com holofotes coloridos e artistas em ação, atmosfera vibrante e energética de um evento ao vivo noturno" />
+            </section>
+
+        <section id="info" class="info">
+            <h2>Detalhes do Evento</h2>
+            <div class="info-details">
+                <div class="detail">
+                    <h3>Data</h3>
+                    <p>26 de outubro de 2025, das 14h as 22h</p>
+                </div>
+                <div class="detail">
+                    <h3>Local</h3>
+                    <p>AV. Henry Ford 511, Parque da Mooca | SP</p>
+                </div>
+                <div class="detail">
+                    <h3>Descrição</h3>
+                    <p>Experimente o poder da música ao vivo com artistas renomados, efeitos visuais impressionantes e uma noite que você jamais esquecerá. Ingressos limitados!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="footer">
+        <h3>Contate-nos</h3>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" aria-label="Instagram">Instagram</a>
+            <a href="https://www.facebook.com/?locale=pt_BR" aria-label="Facebook">Facebook</a>
+            <a href="https://x.com/" aria-label="Twitter">Twitter</a>
+        </div>
+        <div class="contact">
+            <p>Email: contato@thechoice.com | Telefone: (11) 9999-8888</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+
+        menuToggle.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                navMenu.classList.toggle('active');
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>galeria de imagens</title>
+</head>
+<body>
+    <h1>OS TENIS MAIS PERFEITOS DO MUNDO</h1>
+    <div class="gallery">
+        <div class="gallery-item" onclick="openModal(this.querySelector('img').src)">
+            <img src="html1.png" alt="tnnn" />
+        </div>
+        <div class="gallery-item" onclick="openModal(this.querySelector('img').src)">
+            <img src="html2.png" alt="tnnnn" />
+        </div>
+        <div class="gallery-item" onclick="openModal(this.querySelector('img').src)">
+            <img src="html3.png" alt="tnnnnnn" />
+        </div>
+        <div class="gallery-item" onclick="openModal(this.querySelector('img').src)">
+            <img src="html4.png" alt="tnnnnn" />
+        </div>
+         <div class="gallery-item" onclick="openModal(this.querySelector('img').src)">
+            <img src="html5.png" alt="tnnnnnnnn" />
+        </div>
+        <div class="gallery-item" onclick="openModal(this.querySelector('img').src)">
+            <img src="html6.png" alt="tnnnnnnnn" />
+        </div>
+    </div>
+
+    <div id="modal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modalImg" class="modal-content" alt="Enlarged view of the selected image" />
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById('modal').style.display = 'flex';
+            document.getElementById('modalImg').src = src;
+        }
+
+        function closeModal() {
+            document.getElementById('modal').style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('modal');
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+
+
+</body>
+</html>
